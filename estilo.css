@@ -121,7 +121,24 @@ footer {
 .valoracion input:checked ~ label {
     color: gold;
 }
-href {
+
+.tabla-shorts a {
     color: #fafafa;
     text-decoration: none;
+}
+
+.tabla-shorts a:hover {
+    color: #8b0000;
+}
+
+.tabla-shorts {
+    margin: 40px auto;
+    border-collapse: collapse;
+    width: 80%;
+    text-align: center;
+}
+.tabla-shorts th,
+.tabla-shorts td {
+    text-align: center;
+    padding: 15px;
 }
