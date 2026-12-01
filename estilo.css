@@ -121,3 +121,7 @@ footer {
 .valoracion input:checked ~ label {
     color: gold;
 }
+href {
+    color: #fafafa;
+    text-decoration: none;
+}
